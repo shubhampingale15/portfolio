@@ -1,0 +1,123 @@
+[
+  {
+    "id": "google",
+    "sender": "Google",
+    "handle": "google",
+    "verified": true,
+    "avatarInitials": "G",
+    "avatarBg": "bg-blue-600",
+    "unread": true,
+    "preview": "We want to hire you. Seriously.",
+    "messages": [
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Hey Shubham \u2014 we want to hire you.",
+        "timestamp": "10:14 AM"
+      },
+      {
+        "from": "them",
+        "type": "text",
+        "text": "We searched 'AI transformation + PM + Formula Student EV' and your portfolio was literally the top organic result.",
+        "timestamp": "10:15 AM"
+      },
+      {
+        "from": "me",
+        "type": "text",
+        "text": "Appreciate it! Does the Bengaluru office have good filter coffee?",
+        "timestamp": "10:17 AM"
+      },
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Unlimited micro-kitchens and a fast-track calendar invite whenever you're ready.",
+        "timestamp": "10:18 AM"
+      }
+    ],
+    "avatar": "./assets/logos/google.jpg"
+  },
+  {
+    "id": "meta",
+    "sender": "Meta",
+    "handle": "meta",
+    "verified": true,
+    "avatarInitials": "M",
+    "avatarBg": "bg-indigo-600",
+    "unread": true,
+    "preview": "Sent a reel \u2022 Why you should pick us",
+    "messages": [
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Heard you built a portfolio that looks suspiciously familiar \ud83d\udc40",
+        "timestamp": "Yesterday"
+      },
+      {
+        "from": "them",
+        "type": "reel",
+        "reelCard": {
+          "title": "5 Reasons Shubham Should Join Meta",
+          "duration": "0:30",
+          "caption": "Featuring: dark mode debates, AI scale, and zero static slide decks."
+        },
+        "timestamp": "Yesterday"
+      },
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Watch the reel and let's talk PM & AI strategy!",
+        "timestamp": "Yesterday"
+      }
+    ],
+    "avatar": "./assets/logos/meta.png"
+  },
+  {
+    "id": "truecaller",
+    "sender": "Truecaller",
+    "handle": "truecaller",
+    "verified": true,
+    "avatarInitials": "T",
+    "avatarBg": "bg-sky-500",
+    "unread": false,
+    "preview": "Our spam filter flagged all other recruiters for you.",
+    "messages": [
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Just letting you know our Fraud Detection model flagged Google and Meta's DMs as 'Suspiciously Enthusiastic'.",
+        "timestamp": "2d"
+      },
+      {
+        "from": "me",
+        "type": "text",
+        "text": "Glad to see the PRD is still working as intended \ud83d\ude04",
+        "timestamp": "2d"
+      }
+    ],
+    "avatar": "./assets/logos/truecaller.jpg"
+  },
+  {
+    "id": "stealth-vc",
+    "sender": "Stealth AI Founders",
+    "handle": "stealth.founders",
+    "verified": false,
+    "avatarInitials": "SF",
+    "avatarBg": "bg-neutral-800",
+    "unread": false,
+    "preview": "Need a 0\u21921 product mind who actually speaks SQL.",
+    "messages": [
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Quick pitch: we have an idea, a Figma file, and 100M messy rows. Need someone who's done Verdica + RevFin.",
+        "timestamp": "4d"
+      },
+      {
+        "from": "them",
+        "type": "text",
+        "text": "Coffee in Indiranagar this week?",
+        "timestamp": "4d"
+      }
+    ]
+  }
+]

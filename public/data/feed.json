@@ -1,0 +1,35 @@
+[
+  {
+    "id": "feed-1",
+    "date": "2026-12-10",
+    "topic": "AI & Consulting",
+    "readTime": "2 min read",
+    "mediaUrl": "",
+    "accentGradient": "from-indigo-600 via-blue-600 to-cyan-500",
+    "mediaAlt": "Interactive 3D workflows vs static consulting decks",
+    "caption": "Why interactive 3D process visualisers beat 60-slide consulting decks every single time.",
+    "body": "When walking aerospace stakeholders through a BOM-to-shop-floor production lifecycle, static slides hide dependencies. Turning a complex process into an interactive visualiser immediately changes the conversation from 'what does box 14 mean?' to real operational decisions."
+  },
+  {
+    "id": "feed-2",
+    "date": "2026-11-28",
+    "topic": "Product Management",
+    "readTime": "2 min read",
+    "mediaUrl": "",
+    "accentGradient": "from-rose-500 via-orange-500 to-amber-500",
+    "mediaAlt": "User interviews and non-English product localization",
+    "caption": "30+ user interviews taught me more about localization than any dashboard ever could.",
+    "body": "Quantitative SQL analysis showed us where Smart Message ID volume was growing, but sitting with non-English users revealed why trust broke down at the exact moment a message arrived. Pairing SQL sizing with qualitative friction mapping is still the sharpest PM superpower."
+  },
+  {
+    "id": "feed-3",
+    "date": "2026-11-12",
+    "topic": "Data Analytics",
+    "readTime": "1 min read",
+    "mediaUrl": "",
+    "accentGradient": "from-emerald-600 to-teal-700",
+    "mediaAlt": "Geofencing 112M trip points with K-means",
+    "caption": "Seed note: Replace this entry in public/data/feed.json with your own field notes and learnings.",
+    "body": "This feed loads straight from public/data/feed.json. Add short reflections, product teardowns, book notes, or engineering wins anytime\u2014no React changes required."
+  }
+]

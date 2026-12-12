@@ -1,0 +1,362 @@
+[
+  {
+    "id": "accenture-loomiq",
+    "title": "LoomIQ — AI Textile Marketplace",
+    "category": "Strategy Deck",
+    "role": "National 2nd Runner-Up • Team Prefiq",
+    "period": "Accenture Strategy Connect S4",
+    "isSkeleton": false,
+    "thumbnail": "./assets/decks/accenture-loomiq-cover.jpg",
+    "accentGradient": "from-purple-700 to-indigo-950",
+    "summary": "National podium-winning strategy deck (out of 9,000+ students) proposing LoomIQ: an AI-powered B2B yarn marketplace disintermediating India's broker-heavy textile supply chain with Computer Vision QC, ML supplier matching, and Blockchain-AI traceability.",
+    "impactMetrics": [
+      "National 2nd Runner-Up out of 9,000+ students (earned PPI)",
+      "99% automated defect detection, -60% disputes, -30% returns",
+      "+25% RFQ-to-Order conversion & -50% demand forecast error"
+    ],
+    "techStack": [
+      "Strategy",
+      "AI Supply Chain",
+      "B2B Marketplace",
+      "GTM"
+    ],
+    "media": [
+      {
+        "url": "./assets/decks/accenture-loomiq-cover.jpg",
+        "alt": "LoomIQ cover post",
+        "caption": "LoomIQ — Accenture Strategy Connect Season 4 (National 2nd Runner-Up)"
+      },
+      {
+        "url": "./assets/decks/accenture-s2.jpg",
+        "alt": "LoomIQ supply chain slide",
+        "caption": "Slide 2: Streamlining the fragmented yarn supply chain & buyer/seller personas"
+      },
+      {
+        "url": "./assets/decks/accenture-s3.jpg",
+        "alt": "LoomIQ AI architecture slide",
+        "caption": "Slide 3: Smart supplier matching, Computer Vision QC & demand forecasting"
+      }
+    ],
+    "links": {
+      "github": "",
+      "demo": "",
+      "caseStudy": "https://drive.google.com/file/d/1771y1-AfWMj7ZBxxQUxxXUmn9TbdXtii/view?usp=drivesdk"
+    }
+  },
+  {
+    "id": "flipkart-orah",
+    "title": "Orah — Bringing Boredom Back",
+    "category": "Product Deck",
+    "role": "Product Design Case • IIT KGP",
+    "period": "Flipkart APM Case",
+    "isSkeleton": false,
+    "thumbnail": "./assets/decks/flipkart-orah-cover.jpg",
+    "accentGradient": "from-blue-700 to-slate-950",
+    "summary": "Product design case for Flipkart APM tackling constant digital distraction and falling creativity. Introduces Orah — a screen-free, self-healing thermochromic sensory anchor and Ritual Box ('micro-dose') paired with The Boredom Tank ('macro-dose') to unlock the brain's Default Mode Network.",
+    "impactMetrics": [
+      "Physical state-break designed outside the digital distraction loop",
+      "Material science concept: self-healing PDMS with color-shifting aura",
+      "Full 8-slide teardown from user crisis & personas to MVP & adoption"
+    ],
+    "techStack": [
+      "Product Design",
+      "User Research",
+      "Hardware UX",
+      "Flipkart APM"
+    ],
+    "media": [
+      {
+        "url": "./assets/decks/flipkart-orah-cover.jpg",
+        "alt": "Orah Flipkart APM cover",
+        "caption": "Orah — Bringing Boredom Back, For Good (Flipkart APM Case)"
+      },
+      {
+        "url": "./assets/decks/flipkart-s5.jpg",
+        "alt": "Orah product science slide",
+        "caption": "Slide 5: Why a physical product & how Orah's self-healing material works"
+      },
+      {
+        "url": "./assets/decks/flipkart-s6.jpg",
+        "alt": "Orah Kit and Boredom Tank slide",
+        "caption": "Slide 6: The Orah Ritual Box (micro-dose) & Boredom Tank (macro-dose)"
+      }
+    ],
+    "links": {
+      "github": "",
+      "demo": "",
+      "caseStudy": "https://drive.google.com/file/d/1lQxBUmL417wLn2JPl1r1BX0xhUmKrP5P/view?usp=drivesdk"
+    }
+  },
+  {
+    "id": "meesho-dice-mitras",
+    "title": "Meesho Mitras — Rural Growth",
+    "category": "Growth Deck",
+    "role": "Product & GTM Strategy • Team Prefiq",
+    "period": "Meesho DICE Challenge S2",
+    "isSkeleton": false,
+    "thumbnail": "./assets/decks/meesho-dice-cover.jpg",
+    "accentGradient": "from-pink-700 to-purple-950",
+    "summary": "Growth & product strategy deck for Meesho DICE Challenge Season 2 targeting rural India's first-time e-commerce buyers via trusted village 'Meesho Mitras' hubs, AI-powered vernacular Bargain Buddy, Meesho TV discovery feeds, and quarterly Meesho Melas.",
+    "impactMetrics": [
+      "RICE-prioritized rural persona strategy for Hindi Belt expansion",
+      "Hyper-local Meesho Mitra hub model reducing last-mile friction & building trust",
+      "2x adoption playbook combining Meesho Lite, WhatsApp seeding & Bargain Wheel"
+    ],
+    "techStack": [
+      "Growth Strategy",
+      "RICE",
+      "Vernacular AI",
+      "Rural GTM"
+    ],
+    "media": [
+      {
+        "url": "./assets/decks/meesho-dice-cover.jpg",
+        "alt": "Meesho DICE cover post",
+        "caption": "Meesho Mitras — Unlocking Rural E-Commerce (Meesho DICE S2)"
+      },
+      {
+        "url": "./assets/decks/meesho-s1.jpg",
+        "alt": "Meesho DICE cover slide",
+        "caption": "Slide 1: Team Prefiq (IIT Kharagpur) — Meesho DICE Challenge Season 2"
+      },
+      {
+        "url": "./assets/decks/meesho-s3.jpg",
+        "alt": "Meesho Mitras hub and service slide",
+        "caption": "Slide 3: Meesho TV, AI Bargain Buddy & the Meesho Mitra village hub journey"
+      }
+    ],
+    "links": {
+      "github": "",
+      "demo": "",
+      "caseStudy": "https://drive.google.com/file/d/1tKvtpzshTMmTUA0_8zgqTEUK0gxniR1N/view?usp=drivesdk"
+    }
+  },
+  {
+    "id": "search-lens",
+    "title": "Search Lens",
+    "category": "Chrome Extension",
+    "role": "Creator & Developer",
+    "period": "2026",
+    "isSkeleton": false,
+    "thumbnail": "./assets/projects/search-lens-cover.jpg",
+    "accentGradient": "from-rose-600 to-orange-600",
+    "summary": "Chrome extension that upgrades YouTube search with finer search filters, custom themes, color filters, and a one-click Shorts toggle.",
+    "impactMetrics": [
+      "Granular YouTube search filtering beyond native options",
+      "Built-in custom themes, color filter controls & Shorts switch",
+      "Written in TypeScript as a lightweight Manifest V3 extension"
+    ],
+    "techStack": [
+      "TypeScript",
+      "Chrome Extension",
+      "YouTube UI"
+    ],
+    "media": [
+      {
+        "url": "./assets/projects/search-lens-cover.jpg",
+        "alt": "Search Lens cover",
+        "caption": "Search Lens — Chrome Extension for YouTube Search"
+      },
+      {
+        "url": "./assets/projects/search-lens-detail.jpg",
+        "alt": "Search Lens breakdown",
+        "caption": "Slide 2: Architecture, Manifest V3 & Distraction-Free Controls"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/shubhampingale15/search-lens",
+      "demo": "",
+      "caseStudy": ""
+    }
+  },
+  {
+    "id": "fintrack",
+    "title": "FinTrack",
+    "category": "Web App",
+    "role": "Creator & Developer",
+    "period": "2026",
+    "isSkeleton": false,
+    "thumbnail": "./assets/projects/fintrack-cover.jpg",
+    "accentGradient": "from-emerald-600 to-teal-700",
+    "summary": "Personal finance and expense tracking web application built in JavaScript. Ready to link directly to a free Vercel deployment.",
+    "impactMetrics": [
+      "Clean JavaScript architecture ready for static/Vercel Hobby hosting",
+      "Add live demo URL once deployed to Vercel"
+    ],
+    "techStack": [
+      "JavaScript",
+      "FinTech",
+      "Web App"
+    ],
+    "media": [
+      {
+        "url": "./assets/projects/fintrack-cover.jpg",
+        "alt": "FinTrack cover",
+        "caption": "FinTrack — Personal Finance & Expense Tracker"
+      },
+      {
+        "url": "./assets/projects/fintrack-detail.jpg",
+        "alt": "FinTrack breakdown",
+        "caption": "Slide 2: Expense Categorization & Zero-Cost Static Architecture"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/shubhampingale15/FinTrack",
+      "demo": "",
+      "caseStudy": ""
+    }
+  },
+  {
+    "id": "call-it",
+    "title": "Call It",
+    "category": "Mobile / Web App",
+    "role": "Creator & Developer",
+    "period": "2026",
+    "isSkeleton": false,
+    "thumbnail": "./assets/projects/call-it-cover.jpg",
+    "accentGradient": "from-violet-600 to-indigo-700",
+    "summary": "A social prediction game about your own life, built as an Expo + Supabase pilot in TypeScript.",
+    "impactMetrics": [
+      "Cross-platform Expo frontend backed by Supabase realtime/auth",
+      "Social prediction mechanics designed for friends & groups"
+    ],
+    "techStack": [
+      "TypeScript",
+      "Expo",
+      "Supabase",
+      "React Native"
+    ],
+    "media": [
+      {
+        "url": "./assets/projects/call-it-cover.jpg",
+        "alt": "Call It cover",
+        "caption": "Call It — Social Prediction Game About Your Own Life"
+      },
+      {
+        "url": "./assets/projects/call-it-detail.jpg",
+        "alt": "Call It breakdown",
+        "caption": "Slide 2: Expo + Supabase Realtime Architecture & Retention Loops"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/shubhampingale15/call-it",
+      "demo": "",
+      "caseStudy": ""
+    }
+  },
+  {
+    "id": "verdica-legaltech",
+    "title": "Verdica — LegalTech MVP",
+    "category": "Product",
+    "role": "Product & Strategy",
+    "period": "Nov '24 – Mar '25",
+    "isSkeleton": true,
+    "thumbnail": "./assets/projects/verdica-cover.jpg",
+    "accentGradient": "from-blue-600 to-indigo-700",
+    "summary": "Conceptualised a LegalTech MVP for Delhi NCR covering search, booking, reviews, and payments, validated with 10 working lawyers.",
+    "impactMetrics": [
+      "30% fewer irrelevant bookings targeted via AI chatbot pilot",
+      "~200 monthly drafting hours saved via document automation",
+      "Mixpanel funnel, SLA & adoption dashboards instrumented"
+    ],
+    "techStack": [
+      "Product Strategy",
+      "AI Chatbot",
+      "Mixpanel",
+      "MVP Design"
+    ],
+    "media": [
+      {
+        "url": "./assets/projects/verdica-cover.jpg",
+        "alt": "Verdica — LegalTech MVP cover",
+        "caption": "Verdica — AI-Powered LegalTech MVP (Delhi NCR)"
+      },
+      {
+        "url": "./assets/projects/verdica-detail.jpg",
+        "alt": "Verdica — LegalTech MVP breakdown",
+        "caption": "Slide 2: AI Triage Pilot, Document Automation & Mixpanel SLAs"
+      }
+    ],
+    "links": {
+      "github": "",
+      "demo": "",
+      "caseStudy": ""
+    }
+  },
+  {
+    "id": "ecommerce-risk-insights",
+    "title": "E-Commerce Risk Insights",
+    "category": "Analytics",
+    "role": "Data Analytics",
+    "period": "Jul '25 – Aug '25",
+    "isSkeleton": true,
+    "thumbnail": "./assets/projects/ecommerce-risk-cover.jpg",
+    "accentGradient": "from-emerald-600 to-cyan-700",
+    "summary": "End-to-end BigQuery ETL and Power BI risk analytics across 95K customers and 98.6K orders representing $16M in revenue.",
+    "impactMetrics": [
+      "Uncovered 3.1% repeat purchase rate across 95K customers",
+      "Isolated 6 critical risk exposures across 30+ categories",
+      "Flagged 88.4% late deliveries (avg 11-day delay) via DAX dashboards"
+    ],
+    "techStack": [
+      "SQL",
+      "BigQuery",
+      "Power BI",
+      "DAX"
+    ],
+    "media": [
+      {
+        "url": "./assets/projects/ecommerce-risk-cover.jpg",
+        "alt": "E-Commerce Risk Insights cover",
+        "caption": "E-Commerce Risk Insights — BigQuery & Power BI ($16M GMV)"
+      },
+      {
+        "url": "./assets/projects/ecommerce-risk-detail.jpg",
+        "alt": "E-Commerce Risk Insights breakdown",
+        "caption": "Slide 2: Key Findings Across 95K Customers & 98.6K Orders"
+      }
+    ],
+    "links": {
+      "github": "",
+      "demo": "",
+      "caseStudy": ""
+    }
+  },
+  {
+    "id": "10-days-10-products",
+    "title": "10 Days 10 Products Challenge",
+    "category": "Product",
+    "role": "Product Teardown",
+    "period": "Mar '25 – Apr '25",
+    "isSkeleton": true,
+    "thumbnail": "./assets/projects/10-days-10-products-cover.jpg",
+    "accentGradient": "from-orange-500 to-rose-600",
+    "summary": "Structured teardowns of 10 consumer products including Meesho, Cars24, and Navi, benchmarking onboarding, retention, and monetisation.",
+    "impactMetrics": [
+      "Benchmarked 25+ usability gaps with targeted UX fixes",
+      "Mapped 50+ cross-product feature trade-offs & market fit patterns"
+    ],
+    "techStack": [
+      "Product Teardowns",
+      "UX Benchmarking",
+      "Growth Strategy"
+    ],
+    "media": [
+      {
+        "url": "./assets/projects/10-days-10-products-cover.jpg",
+        "alt": "10 Days 10 Products Challenge cover",
+        "caption": "10 Days, 10 Products — Consumer Teardown Series"
+      },
+      {
+        "url": "./assets/projects/10-days-10-products-detail.jpg",
+        "alt": "10 Days 10 Products Challenge breakdown",
+        "caption": "Slide 2: Synthesis Across Meesho, Cars24, Navi & 7 Top Apps"
+      }
+    ],
+    "links": {
+      "github": "",
+      "demo": "",
+      "caseStudy": ""
+    }
+  }
+]

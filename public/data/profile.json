@@ -1,0 +1,174 @@
+{
+  "name": "Shubham Pingale",
+  "handle": "shubham.pingale",
+  "verified": true,
+  "headline": "Management Consulting Associate @ Accenture Strategy & Consulting",
+  "bio": [
+    "AI-led digital transformation & internal AI tools for Aerospace & Defense",
+    "B.Tech (Hons.) IIT Kharagpur '26 • Entrepreneurship & Innovation",
+    "Ex-Truecaller (PM) • RevFin • Bernhard Schulte • Pentathlon VC"
+  ],
+  "location": "Bengaluru, India",
+  "avatar": "./assets/avatar.jpg",
+  "avatarFallbackInitials": "SP",
+  "stats": [
+    {
+      "label": "projects",
+      "value": "9"
+    },
+    {
+      "label": "internships",
+      "value": "4"
+    },
+    {
+      "label": "podiums",
+      "value": "4+"
+    }
+  ],
+  "links": {
+    "cvUrl": "./assets/cv/Shubham_Pingale_V0.pdf",
+    "email": "shubham.pingale.iitkgp@gmail.com",
+    "phone": "+91 9421684652",
+    "linkedin": "https://www.linkedin.com/in/shubham-pingale-iit/",
+    "github": "https://github.com/shubhampingale15",
+    "decksFolder": "https://drive.google.com/drive/folders/14u5qiNUrkjM9gS1A61-yhj7wBqvQDQvD"
+  },
+  "highlights": [
+    {
+      "id": "experience",
+      "title": "Experience",
+      "icon": "briefcase",
+      "items": [
+        {
+          "role": "Management Consulting Associate",
+          "org": "Accenture Strategy & Consulting",
+          "period": "Jun '26 – Present",
+          "summary": "Driving AI-led digital transformation for a US eVTOL leader and building internal AI tools for A&D teams.",
+          "bullets": [
+            "Led end-to-end testing of production order lifecycle (BOM to shop-floor routing), including a parameter effectivity POC.",
+            "Designed an interactive 3D process visualiser for client sales pitches as an alternative to static decks.",
+            "Created 3 knowledge assets on MRO & AI in Air Traffic Management, including a live AI demo.",
+            "Built an AI-powered deal intelligence dashboard automating pipeline tracking, overdue alerts & AI meeting briefs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "internships",
+      "title": "Internships",
+      "icon": "layers",
+      "items": [
+        {
+          "role": "Product Management Intern",
+          "org": "Truecaller (Bangalore)",
+          "period": "May '25 – Jul '25",
+          "bullets": [
+            "Raised Smart Message ID (MID) target from 400M to 560M/day via SQL & Excel analysis (~7% revenue growth).",
+            "Proposed non-English MID translation after 30+ user interviews (projected +8.8% global engagement).",
+            "Led end-to-end Fraud Detection feature lifecycle from PRDs & UI to scrum alignment (targeting +8% adoption)."
+          ]
+        },
+        {
+          "role": "Technical Analytics Intern",
+          "org": "Bernhard Schulte Shipmanagement (Mumbai)",
+          "period": "Dec '24 – Feb '25",
+          "bullets": [
+            "Built an interactive Excel inspection-zone tool for 14 VLOCs across 5 fleets.",
+            "Devised an OpenCV + edge detection crack-tracking model saving $0.5M per ship in repair costs.",
+            "Managed PMS spare-part inventories (300+ critical parts) across 4 bulk carriers."
+          ]
+        },
+        {
+          "role": "Strategy & Analytics Intern",
+          "org": "RevFin (New Delhi)",
+          "period": "May '24 – Jul '24",
+          "bullets": [
+            "Engineered K-means geofencing on 112M trip points, cutting 120 man-hours as 1st RevFin Command Centre project.",
+            "Analysed 28.5K–38K loans to refine payment-method risk strategies and EMI delinquency metrics."
+          ]
+        },
+        {
+          "role": "Founder's Office Intern",
+          "org": "GTM Dialogues by Pentathlon Ventures",
+          "period": "Jan '24 – Feb '24",
+          "bullets": [
+            "Boosted follow-up meetings by 50% collaborating with 6 founders & Managing Partner on PMF testing.",
+            "Crafted 10+ pitch deck templates and 6 GTM posts analysing SaaS pricing and strategy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "icon": "graduation-cap",
+      "items": [
+        {
+          "role": "B.Tech. (Hons.) Ocean Engg. & Naval Architecture",
+          "org": "IIT Kharagpur",
+          "period": "2022 – 2026",
+          "summary": "Micro-Specialization in Entrepreneurship & Innovation • CGPA: 7.77 / 10"
+        },
+        {
+          "role": "HSC (XII) — 89.83%",
+          "org": "AUBHSJC, Pune",
+          "period": "2022"
+        },
+        {
+          "role": "SSC (X) — 98.60%",
+          "org": "Dr. KPMV, Jalgaon",
+          "period": "2020"
+        }
+      ]
+    },
+    {
+      "id": "awards",
+      "title": "Awards",
+      "icon": "trophy",
+      "items": [
+        {
+          "role": "National Winner — 2nd Runner-Up",
+          "org": "Accenture Strategy Connect (9,000+ students)",
+          "summary": "Earned a Pre-Placement Interview opportunity."
+        },
+        {
+          "role": "4 National Podium Finishes",
+          "org": "15+ PM & Case Competitions (IITs / IIMs)"
+        },
+        {
+          "role": "Finalist (Top 2,000+ startups)",
+          "org": "Empresario 2024 Business Model Contest"
+        },
+        {
+          "role": "Formula Bharat 2025",
+          "org": "TeamKART 1st Formula Student EV (40+ teams)"
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership",
+      "icon": "users",
+      "items": [
+        {
+          "role": "Team Manager & Finance Head",
+          "org": "TeamKART Motorsports, IIT Kharagpur",
+          "period": "Apr '23 – Apr '26",
+          "summary": "Led 81 members to build the team's 1st EV; raised 40L+ sponsorships (+372% YoY) on a 45L+ budget."
+        },
+        {
+          "role": "Curation & Logistics Head",
+          "org": "TEDxIITKharagpur",
+          "period": "Apr '23 – Aug '25",
+          "summary": "Revitalised offline TEDx after 3 years; 8 speakers, 98% positive feedback, 70K YouTube views."
+        },
+        {
+          "role": "Student Member",
+          "org": "Students' Branding & Relations Cell, IIT KGP",
+          "period": "Apr '23 – Jun '24",
+          "summary": "Contributed to QS ranking jump (271 → 222); raised INR 10L+ for Young Innovators' Program (1,200+ registrations)."
+        }
+      ]
+    }
+  ]
+}

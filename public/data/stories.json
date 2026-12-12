@@ -1,0 +1,30 @@
+[
+  {
+    "id": "3d-sim",
+    "label": "3D Sim",
+    "avatar": "./assets/stories/3D_SIM.jpeg",
+    "slides": [
+      {
+        "type": "image",
+        "mediaUrl": "./assets/stories/3D_SIM.jpeg",
+        "headline": "3D Enterprise Simulator",
+        "body": "Interactive 3D process visualiser replacing static consulting decks.",
+        "durationMs": 6000
+      }
+    ]
+  },
+  {
+    "id": "in-a-meeting",
+    "label": "In a Meeting",
+    "avatar": "./assets/stories/In_a_meeting.jpeg",
+    "slides": [
+      {
+        "type": "image",
+        "mediaUrl": "./assets/stories/In_a_meeting.jpeg",
+        "headline": "In a Meeting",
+        "body": "Live SAP workflow & production order lifecycle testing.",
+        "durationMs": 6000
+      }
+    ]
+  }
+]
