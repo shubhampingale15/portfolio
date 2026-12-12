@@ -176,8 +176,7 @@ export function MessagesView({
                 title="Playful portfolio Easter egg — mock inbox"
                 className="inline-flex items-center gap-1 text-[11px] text-neutral-400"
               >
-                <Info className="w-3.5 h-3.5" />
-                Parody DM
+                <Info className="w-5 h-5" />
               </span>
             </header>
 
@@ -260,7 +259,7 @@ export function MessagesView({
                   type="text"
                   value={draft}
                   onChange={(e) => setDraft(e.target.value)}
-                  placeholder={`Message ${activeThread.sender} (local mock)...`}
+                  placeholder="Message..."
                   aria-label={`Message ${activeThread.sender}`}
                   className="flex-1 bg-transparent text-sm focus:outline-none placeholder:text-neutral-400"
                 />

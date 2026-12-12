@@ -71,7 +71,7 @@ export function ProfileHeader({ profile, onOpenContact, onOpenStories, onOpenHig
   };
 
   return (
-    <section aria-label="Profile header" className="max-w-[660px] mx-auto pb-6">
+    <section aria-label="Profile header" className="w-full max-w-[740px] pb-6">
       <div className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-10">
         {/* Avatar with Story Ring */}
         <button
