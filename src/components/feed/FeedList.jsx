@@ -23,7 +23,7 @@ export function FeedList({
   }, [posts, selectedTopic]);
 
   return (
-    <section aria-label="Insights and learnings feed" className="max-w-[540px] mx-auto">
+    <section aria-label="Insights and learnings feed" className="w-full max-w-[560px]">
       {/* Topic Filter Pills */}
       {topics.length > 2 && (
         <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4">

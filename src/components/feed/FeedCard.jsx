@@ -49,10 +49,18 @@ export function FeedCard({
       <header className="flex items-center justify-between py-3">
         <div className="flex items-center gap-3 min-w-0">
           <div className="story-ring p-[2px] rounded-full flex-shrink-0">
-            <div className="w-8 h-8 rounded-full bg-white dark:bg-black p-[1.5px]">
-              <div className="w-full h-full rounded-full bg-gradient-to-br from-indigo-600 to-pink-500 flex items-center justify-center text-white text-[11px] font-bold">
-                {profile?.avatarFallbackInitials || 'SP'}
-              </div>
+            <div className="w-8 h-8 rounded-full bg-white dark:bg-[#0C1014] p-[1.5px]">
+              {profile?.avatar ? (
+                <img
+                  src={profile.avatar}
+                  alt={profile?.name || 'Shubham Pingale'}
+                  className="w-full h-full rounded-full object-cover object-top"
+                />
+              ) : (
+                <div className="w-full h-full rounded-full bg-gradient-to-br from-indigo-600 to-pink-500 flex items-center justify-center text-white text-[11px] font-bold">
+                  {profile?.avatarFallbackInitials || 'SP'}
+                </div>
+              )}
             </div>
           </div>
           <div className="min-w-0">

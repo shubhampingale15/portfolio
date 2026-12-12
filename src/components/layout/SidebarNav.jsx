@@ -49,13 +49,23 @@ export function SidebarNav({
       id: 'profile',
       label: 'Profile',
       renderIcon: (a) => (
-        <span
-          className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 text-white ${
-            a ? 'ring-2 ring-neutral-900 dark:ring-white' : ''
-          }`}
-        >
-          {profile?.avatarFallbackInitials || 'SP'}
-        </span>
+        profile?.avatar ? (
+          <img
+            src={profile.avatar}
+            alt={profile?.name || 'Profile'}
+            className={`w-6 h-6 rounded-full object-cover object-top ${
+              a ? 'ring-2 ring-neutral-900 dark:ring-white' : ''
+            }`}
+          />
+        ) : (
+          <span
+            className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 text-white ${
+              a ? 'ring-2 ring-neutral-900 dark:ring-white' : ''
+            }`}
+          >
+            {profile?.avatarFallbackInitials || 'SP'}
+          </span>
+        )
       ),
     },
   ];
