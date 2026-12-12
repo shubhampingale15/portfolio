@@ -9,7 +9,7 @@ import { ExploreView } from './components/explore/ExploreView';
 import { FeedList } from './components/feed/FeedList';
 import { MessagesView } from './components/messages/MessagesView';
 import { ContactModal } from './components/contact/ContactModal';
-import { IgMessagesIcon } from './components/icons/IgIcons';
+import { IgMessengerIcon } from './components/icons/IgIcons';
 import { useLocalStorage } from './hooks/useLocalStorage';
 
 export default function App() {
