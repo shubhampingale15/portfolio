@@ -14,7 +14,7 @@ import { useLocalStorage } from './hooks/useLocalStorage';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('profile');
-  const [theme, setTheme] = useLocalStorage('portfolio-theme', 'dark');
+  const [theme, setTheme] = useLocalStorage('portfolio-theme-v2', 'dark');
   const [appreciatedIds, setAppreciatedIds] = useLocalStorage('portfolio-appreciated', []);
   const [bookmarkedIds, setBookmarkedIds] = useLocalStorage('portfolio-bookmarked', []);
   const [projectComments, setProjectComments] = useLocalStorage('portfolio-comments', {});
